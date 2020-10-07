@@ -1,7 +1,7 @@
 Pre-Alpha is the first development phase, it focuses on finishing level 1, creating the base game mechanics (storytelling, inventory, PvE and menus). All these versions are buggy, unstable and marked as developement for easier debugging. All versions in this development phase will have version numbers of v0.0.x
 
 ### Versions
-[Read more about version numbers](Version-Numbers)
+[Read more about our versioning](Versioning)
 
 - [Pre-Alpha v0.0.1](Pre-Alpha-v0.0.1)
 - [Pre-Alpha v0.0.1a](Pre-Alpha-v0.0.1a)
