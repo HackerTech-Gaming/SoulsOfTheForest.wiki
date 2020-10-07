@@ -10,4 +10,4 @@ Pre-Alpha v0.0.1a is a patch for [Pre-Alpha v0.0.1](Pre-Alpha-v0.0.1). It fixes 
 
 ***
 
-[◂ Pre-Alpha v0.0.1](Pre-Alpha-v0.0.1) &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;[Pre-Alpha v0.0.2 ▸](Pre-Alpha-v0.0.2)
+[◂ Pre-Alpha v0.0.1](Pre-Alpha-v0.0.1) &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;[Pre-Alpha v0.0.2 ▸](Pre-Alpha-v0.0.2)
