@@ -2,10 +2,12 @@
 
 The official (and best) place to find more info and details about stuff found in Souls of the Forest. There’s also bonus items, like game lore, pro-tips (maybe even some super secret cheat codes! *don’t tell anyone*). 
 
+***
+
 Here’s a list of our most popular and useful pages:
 
-* [Important page](URL)
-* [Popular page 1](URL)
-* [Popular page 2](URL)
+* [Pre-Alpha development phase](Pre-Alpha-development-phase)
+* [Pre-Alpha v0.0.3a](Pre-Alpha-v0.0.3a)
+* [Pre-Alpha v0.0.4 *[UPCOMING]*](Pre-Alpha-v0.0.4)
 * [Popular page 3](URL)
 
