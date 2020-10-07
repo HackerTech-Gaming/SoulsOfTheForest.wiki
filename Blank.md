@@ -1,7 +1,7 @@
 This is a blank placeholder page for links whose pages don’t exist yet.
 
-```md
 To link to this page, type:
+```markdown
 [Name of page that doesn’t exist](Blank)
 ```
 
