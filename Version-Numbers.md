@@ -22,3 +22,7 @@ Intended for development versions between official releases (i.e. between v1.0.3
 ***
 YYYY.MM.Xa
 ***
+YYYY - 4 digit year (i.e. 2020)
+MM - 2 digit month (i.e. 09)
+X - Version, changes every time a new version is reached or resets if the month changes
+a - Revision, same as minor patch, always present
