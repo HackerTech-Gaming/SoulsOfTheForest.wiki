@@ -14,7 +14,7 @@ Z - Major Patch number, changes generally when a major bug(s) is(/are) patched [
 
 a - Minor patch, changes every time a small collection of bugs is patched [lowercase letter]
 ***
-### In Pre-Alpha
+### In [Pre-Alpha](Pre-Alpha-development-phase)
 X - stays at 0
 
 Y - stays at 0
