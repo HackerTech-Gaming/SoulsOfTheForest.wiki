@@ -10,4 +10,4 @@ Pre-Alpha v0.0.2 is a major release that added the run, jump and stand animation
 
 ***
 
-[◂ Pre-Alpha v0.0.2](Pre-Alpha-v0.0.2) &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;[Pre-Alpha v0.0.3 ▸](Pre-Alpha-v0.0.3)
+[◂ Pre-Alpha v0.0.1a](Pre-Alpha-v0.0.1a) &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;[Pre-Alpha v0.0.2a ▸](Pre-Alpha-v0.0.2a)
