@@ -20,7 +20,7 @@ a - Bug fixes for milestone releases
 ## OSGVS type 2
 Intended for development versions between official releases (i.e. between v1.0.3 and v1.1.0)
 ***
-YYYY.MM.Xa
+**YYYY.MM.Xa**
 ***
 YYYY - 4 digit year (i.e. 2020)
 MM - 2 digit month (i.e. 09)
