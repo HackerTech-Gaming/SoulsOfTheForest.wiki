@@ -23,10 +23,18 @@ Z - Milestone releases, changes when a new feature is added
 
 a - Bug fixes for milestone releases
 ***
+### Pre-releases
+#### Pre-Release stage 1 (dev)
+After a version is deemed stable/good enough by the developers, the next development version will use the OSGVS type 1 standard and have `-devN` added to it, where N is the pre-release number. New patch numbers can have `-dev` extensions.
+#### Pre-Release stage 2 (pre)
+Pre-releases will have `-preN` appended to the final version number (so b0.1.0-pre2 is a pre-release of b0.1.0), pre-release numbering is only used for new minor numbers, patch numbers do not apply for these.
+#### Pre-release final stage (rc)
+This stage should only have minor bugs and will be indicated by having `-rcN` appended to the final version number, this should rarely exceed 3 as it’s meant to be stable.
+***
 ## OSGVS type 2
 Intended for development versions between official releases (i.e. between v1.0.3 and v1.1.0)
 ***
-**YYYY.MM.Xa**
+**YYYY.MM.Xa-dev** (eg. 2020.10.5b)
 ***
 YYYY - 4 digit year (i.e. 2020)
 
