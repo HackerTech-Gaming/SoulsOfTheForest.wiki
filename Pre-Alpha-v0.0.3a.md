@@ -1,4 +1,4 @@
-Pre-Alpha v0.0.3a is a minor patch for [Pre-Alpha v0.0.3](Pre-Alpha_v0.0.3).
+Pre-Alpha v0.0.3a is a minor patch for [Pre-Alpha v0.0.3](Pre-Alpha-v0.0.3).
 
 #### Additions
 - Reduced tree stump size in Level 1 scene 2
