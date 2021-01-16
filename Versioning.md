@@ -1,7 +1,7 @@
-Souls of the Forest uses the OS Games versioning standard (OSGVS from now on). Every time a new development stage is reached, the version numbers reset (i.e. alpha a0.3.0 is not the same as beta b0.3.0), a bit like Minecraft. Development releases during full release will use a different versioning system (outlined later)
+Souls of the Forest uses the HackerTech versioning standard (HTVS from now on). Every time a new development stage is reached, the version numbers reset (i.e. alpha a0.3.0 is not the same as beta b0.3.0), a bit like Minecraft. Development releases during full release will use a different versioning system (outlined later)
 
 # How it works
-## OSGVS type 1
+## HTVS type 1
 The system used in *almost* all versions
 ***
 **X.Y.Z[a]** (eg. v1.0.3c)
@@ -31,7 +31,7 @@ Pre-releases will have `-preN` appended to the final version number (eg. v1.0.0-
 #### Pre-release final stage (rc)
 This stage should only have minor bugs and will be indicated by having `-rcN` appended to the final version number (eg. v1.0.0-rc1), this should rarely exceed 3 as it’s meant to be stable, doesnt apply to patch numbers, or beta versions.
 ***
-## OSGVS type 2
+## HTVS type 2
 Intended for development versions between official releases (i.e. between v1.0.3 and v1.1.0)
 ***
 **YYYY.MM.Xa** (eg. 2020.10.5b)
